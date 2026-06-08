@@ -19,6 +19,11 @@ venv/
 # Node / frontend build output
 node_modules/
 dist/
+*.tsbuildinfo
+
+# Generated config artifacts
+frontend/vite.config.js
+frontend/vite.config.d.ts
 
 # OS / editor noise
 .DS_Store
