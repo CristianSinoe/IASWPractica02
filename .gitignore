@@ -1,0 +1,25 @@
+.git
+.codex
+.codex/
+.agents/
+
+# Secrets and local env files
+.env
+*.env
+!.env.example
+!**/.env.example
+
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/
+venv/
+
+# Node / frontend build output
+node_modules/
+dist/
+
+# OS / editor noise
+.DS_Store
+Thumbs.db

@@ -1,0 +1,18 @@
+{
+  "model_type": "rnn",
+  "window_size": 24,
+  "epochs": 1,
+  "batch_size": 128,
+  "train_split": 0.8,
+  "training_metrics": {
+    "mae": 228.14222717285156,
+    "rmse": 289.3156256582074,
+    "mape": 1.5882747247815132,
+    "loss": 0.0024672166910022497,
+    "val_loss": 0.0003223569365218282
+  },
+  "dataset_file": "AEP_hourly.csv",
+  "model_filename": "rnn_ws24_20260427145320.keras",
+  "scaler_filename": "rnn_ws24_20260427145320.pkl",
+  "metadata_filename": "rnn_ws24_20260427145320.json"
+}

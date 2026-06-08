@@ -1,0 +1,18 @@
+{
+  "model_type": "lstm",
+  "window_size": 24,
+  "epochs": 10,
+  "batch_size": 32,
+  "train_split": 0.8,
+  "training_metrics": {
+    "mae": 143.1503143310547,
+    "rmse": 191.77594144926,
+    "mape": 0.9946860373020172,
+    "loss": 0.00014437056961469352,
+    "val_loss": 0.00014163859304971993
+  },
+  "dataset_file": "AEP_hourly.csv",
+  "model_filename": "lstm_ws24_20260427145128.keras",
+  "scaler_filename": "lstm_ws24_20260427145128.pkl",
+  "metadata_filename": "lstm_ws24_20260427145128.json"
+}
